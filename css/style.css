@@ -649,3 +649,17 @@ small{
   }
 
 }
+/* espaçamento entre blocos de experiência */
+.terminal-box + .terminal-box{
+  margin-top:22px;
+}
+
+.terminal-box h3{
+  margin-bottom:16px;
+}
+
+.terminal-box p{
+  margin:18px 0 12px;
+  color:var(--green);
+  font-family:monospace;
+}
